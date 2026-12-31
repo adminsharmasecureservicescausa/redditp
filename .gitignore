@@ -46,3 +46,18 @@ build/Release
 node_modules
 /.DS_Store
 /.idea
+/playwright-report
+/test-results
+/build
+.claude/settings.local.json
+
+# Store credentials for `npm run release`
+.env
+
+# fastlane run output
+/fastlane/report.xml
+/fastlane/Preview.html
+/fastlane/test_output
+
+# App Store Connect API keys
+*.p8
